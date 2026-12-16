@@ -16,3 +16,8 @@ print(type(name))
 print(type(age))
 print(type(salary))
 print(type(is_learning))
+# List
+skills = ["Excel", "Quality Assurance", "Python"]
+
+print("My Skills:", skills)
+print(type(skills))
