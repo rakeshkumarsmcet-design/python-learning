@@ -1,0 +1,7 @@
+COPPER POWDER PRODUCTION REPORT
+Batch Number: CP-2026-001
+Production Quantity: 500 KG
+Mesh Result: 96%
+Quality Status: PASS
+New Batch Number: CP-2026-002
+Production Quantity: 450 KG
